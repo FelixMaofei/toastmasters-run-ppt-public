@@ -1,0 +1,4 @@
+interface:
+  display_name: "头马串场PPT助手"
+  short_description: "从会单或角色接龙一键生成4套视觉风格的离线中文HTML串场PPT"
+  default_prompt: "用 $mingyuan-toastmasters-run-ppt 按这份会单或角色接龙生成单文件离线中文 HTML 串场 PPT，默认 classic 风格，也可切换 midnight-gold、crimson-gala 或 pine-editorial。"

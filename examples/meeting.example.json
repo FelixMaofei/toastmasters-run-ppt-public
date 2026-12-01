@@ -1,0 +1,169 @@
+{
+  "club_name": "Super AI Lab头马俱乐部",
+  "meeting_label": "第250期例会",
+  "meeting_format": "常规例会",
+  "date": "2026-12-03",
+  "weekday": "星期四",
+  "meeting_time": "19:30-21:30",
+  "topic": "慢下来，听见自己",
+  "word_of_day": "留白",
+  "location": "深圳南山科技园",
+  "meeting_manager": "林晚",
+  "include_standard_rules": true,
+  "show_schedule": true,
+  "sections": [
+    {
+      "title": "开场环节",
+      "rows": [
+        {
+          "start": "19:30",
+          "duration": 5,
+          "activity": "事务官开场与会议规则",
+          "role_taker": "林晚",
+          "role_key": "saa",
+          "kind": "rules"
+        },
+        {
+          "start": "19:35",
+          "duration": 5,
+          "activity": "会长致辞",
+          "role_taker": "陈思远",
+          "role_key": "president"
+        },
+        {
+          "start": "19:40",
+          "duration": 5,
+          "activity": "主持人开场",
+          "role_taker": "周明轩",
+          "role_key": "tom"
+        },
+        {
+          "start": "19:45",
+          "duration": 3,
+          "activity": "时间官规则说明",
+          "role_taker": "阿凯",
+          "role_key": "timer"
+        },
+        {
+          "start": "19:48",
+          "duration": 3,
+          "activity": "哼哈官规则说明",
+          "role_taker": "小鱼",
+          "role_key": "ah_counter"
+        },
+        {
+          "start": "19:51",
+          "duration": 4,
+          "activity": "语法官与今日一词",
+          "role_taker": "沈青",
+          "role_key": "grammarian"
+        }
+      ]
+    },
+    {
+      "title": "备稿演讲",
+      "rows": [
+        {
+          "start": "19:55",
+          "duration": 7,
+          "activity": "备稿演讲 1",
+          "role_taker": "张晨",
+          "kind": "prepared_speech",
+          "speech_index": 1,
+          "details": {
+            "title": "把生活调成 0.8 倍速",
+            "project": "L1P1 破冰演讲 · 4-6分钟"
+          }
+        },
+        {
+          "start": "20:02",
+          "duration": 8,
+          "activity": "备稿演讲 2",
+          "role_taker": "王若安",
+          "kind": "prepared_speech",
+          "speech_index": 2,
+          "details": {
+            "title": "一次失败的复盘",
+            "project": "L2P2 · 5-7分钟"
+          }
+        }
+      ]
+    },
+    {
+      "title": "即兴演讲与茶歇",
+      "rows": [
+        {
+          "start": "20:10",
+          "duration": 25,
+          "activity": "即兴演讲环节",
+          "role_taker": "林晚",
+          "role_key": "ttm"
+        },
+        {
+          "start": "20:35",
+          "duration": 10,
+          "activity": "中场休息与合影",
+          "role_taker": "全体伙伴",
+          "owner_required": false,
+          "kind": "break"
+        }
+      ]
+    },
+    {
+      "title": "评估与总结",
+      "rows": [
+        {
+          "start": "20:45",
+          "duration": 4,
+          "activity": "备稿个评 1",
+          "role_taker": "李想",
+          "kind": "prepared_speech_evaluation",
+          "speech_index": 1
+        },
+        {
+          "start": "20:49",
+          "duration": 4,
+          "activity": "备稿个评 2",
+          "role_taker": "赵明",
+          "kind": "prepared_speech_evaluation",
+          "speech_index": 2
+        },
+        {
+          "start": "20:53",
+          "duration": 4,
+          "activity": "时间官报告",
+          "role_taker": "阿凯",
+          "role_key": "timer"
+        },
+        {
+          "start": "20:57",
+          "duration": 4,
+          "activity": "哼哈官报告",
+          "role_taker": "小鱼",
+          "role_key": "ah_counter"
+        },
+        {
+          "start": "21:01",
+          "duration": 4,
+          "activity": "语法官报告",
+          "role_taker": "沈青",
+          "role_key": "grammarian"
+        },
+        {
+          "start": "21:05",
+          "duration": 15,
+          "activity": "总点评报告",
+          "role_taker": "苏禾",
+          "role_key": "ge"
+        },
+        {
+          "start": "21:20",
+          "duration": 10,
+          "activity": "颁奖与闭会",
+          "role_taker": "周明轩",
+          "role_key": "tom"
+        }
+      ]
+    }
+  ]
+}
